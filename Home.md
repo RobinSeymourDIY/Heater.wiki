@@ -1,6 +1,5 @@
                   ARDUINO CODE
 
-
 *********RELAY CONTROLLED HEATER CODE***********
 // First we include the libraries
 #include <OneWire.h> 

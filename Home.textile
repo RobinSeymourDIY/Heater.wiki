@@ -1,9 +1,9 @@
-                  ARDUINO CODE
+                 ARDUINO CODE
 
 *********RELAY CONTROLLED HEATER CODE***********
 // First we include the libraries
-#include <OneWire.h> 
-#include <DallasTemperature.h>
+#include OneWire.h // add < >  to library names
+#include DallasTemperature.h
 /********************************************************************/
 // Data wire is plugged into pin 2 on the Arduino 
 #define ONE_WIRE_BUS 2 
@@ -60,7 +60,6 @@ void loop()
 }
 
   
-
 
 
    
